@@ -1,0 +1,16 @@
+{
+  "locales": [
+    "en-GB",
+    "ar-SA",
+    "bn-BD",
+    "zh-Hant",
+    "en-US"
+  ],
+  "files": {
+    "metadata/en-GB/release_notes.txt": "e3315cac4fe2e795111bf255ecf59e010955cbe03a82710cd4e5a4ef41e669c9",
+    "metadata/ar-SA/release_notes.txt": "6a8414f6205d07f6ffd1d9f49923cda1572b64514f89723f89784bcad9e963bf",
+    "metadata/bn-BD/release_notes.txt": "d0c87ebab4505c85285e8b95f1a669b9a84292006b4a8df8867079481d4c868e",
+    "metadata/zh-Hant/release_notes.txt": "d198584b27ec93970806dbfd674861b058c92a660e8404d46f139fb55896bd36",
+    "metadata/en-US/release_notes.txt": "e3315cac4fe2e795111bf255ecf59e010955cbe03a82710cd4e5a4ef41e669c9"
+  }
+}
