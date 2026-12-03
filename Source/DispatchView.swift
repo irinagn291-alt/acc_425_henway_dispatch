@@ -105,7 +105,11 @@ private final class Desk: ObservableObject {
 }
 
 @main struct HenwayDispatchApp: App {
-    var body: some Scene { WindowGroup { DispatchView() } }
+    var body: some Scene { WindowGroup {
+        WebLaunchView { _ in
+            DispatchView()
+        }
+    } }
 }
 
 struct DispatchView: View {

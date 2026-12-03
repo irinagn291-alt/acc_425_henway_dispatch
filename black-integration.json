@@ -1,0 +1,9 @@
+{
+  "format": 2,
+  "template": "WebViewSample",
+  "files": {
+    "Black/WebViewIntegration.swift": "15dd6cc205373efd41b6563fa307f1d34ee389bb9de266f59ca44bd62212e15e",
+    "Black/BlackResources.bundle/LICENSE.txt": "3ef1fbd5fd9cb08a9e071d6c0c6f68322deda2b93a814e5135a7829495dae698",
+    "Black/BlackResources.bundle/PrivacyInfo.xcprivacy": "a2f436089974f4d595a5ed9b8d6b5600d45decfd62a398dcaa1afa33b15305c9"
+  }
+}

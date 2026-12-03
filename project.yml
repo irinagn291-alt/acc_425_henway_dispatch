@@ -14,11 +14,12 @@ targets:
   HenwayDispatch:
     type: application
     platform: iOS
-    sources: [Source]
+    sources: [Source, Black]
     settings:
       base:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         PRODUCT_BUNDLE_IDENTIFIER: studio.henway.dispatch
+        INFOPLIST_FILE: AppInfo.plist
         INFOPLIST_KEY_CFBundleDisplayName: Henway Dispatch
         INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: "NO"
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.puzzle-games

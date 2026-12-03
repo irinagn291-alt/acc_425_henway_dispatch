@@ -5,6 +5,12 @@
 	};
 	objectVersion = 77;
 	objects = {
+7A1E7EA1DB3A7577EF2E12B4 = {isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "Source/WebLaunchView.swift"; sourceTree = SOURCE_ROOT; };
+D67FC8154C27CC16702A1905 = {isa = PBXBuildFile; fileRef = 7A1E7EA1DB3A7577EF2E12B4; };
+8EB5F2BE035896483A45950D = {isa = PBXFileReference; lastKnownFileType = "sourcecode.swift"; path = "Black/WebViewIntegration.swift"; sourceTree = SOURCE_ROOT; };
+E9185E4554B8F08DCE892ED9 = {isa = PBXBuildFile; fileRef = 8EB5F2BE035896483A45950D; };
+5FE225E20FC58137EC35B8C6 = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = "Black/BlackResources.bundle"; sourceTree = SOURCE_ROOT; };
+7F09638611F06DD4D0E4BE7D = {isa = PBXBuildFile; fileRef = 5FE225E20FC58137EC35B8C6; };
 
 /* Begin PBXBuildFile section */
 		09F865BA42D3330EDD5E6BFF /* HenwayDispatchUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BF5F3E594DA9D120265896C /* HenwayDispatchUITests.swift */; };
@@ -75,6 +81,10 @@
 		C209DFE1DC56CE9406626E57 = {
 			isa = PBXGroup;
 			children = (
+				7A1E7EA1DB3A7577EF2E12B4,
+				8EB5F2BE035896483A45950D,
+				5FE225E20FC58137EC35B8C6,
+
 				34E6312756509F9F461FC229 /* Source */,
 				03811E2ED45C92DF25107071 /* UITests */,
 				723B7B964FA5AAC8D3560D0B /* Products */,
@@ -164,6 +174,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7F09638611F06DD4D0E4BE7D,
+
 				0FD6FA848F73D2215E64AF81 /* Assets.xcassets in Resources */,
 				B211AECB7B270499F563DAE9 /* Localizable.xcstrings in Resources */,
 				5B2945E8830B302EFC931BAC /* PrivacyInfo.xcprivacy in Resources */,
@@ -185,6 +197,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D67FC8154C27CC16702A1905,
+				E9185E4554B8F08DCE892ED9,
+
 				41556C2664C5B026EAE90539 /* CrossingField.swift in Sources */,
 				524269572D94934C164E8285 /* DispatchBook.swift in Sources */,
 				B44DC7244A8DF6C9A9839E0D /* DispatchEngine.swift in Sources */,
@@ -305,6 +320,7 @@
 		9EC11C31D1575EFC754775A2 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				INFOPLIST_FILE = AppInfo.plist;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				INFOPLIST_KEY_CFBundleDisplayName = "Henway Dispatch";
@@ -386,6 +402,7 @@
 		FF658FBC48A3697FBFEDE201 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				INFOPLIST_FILE = AppInfo.plist;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				INFOPLIST_KEY_CFBundleDisplayName = "Henway Dispatch";
